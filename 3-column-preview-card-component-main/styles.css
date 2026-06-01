@@ -1,0 +1,104 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+   background-color: hsl(0, 0%, 95%); /* Very light gray background */
+    font-family: "Lexend Deca", sans-serif;
+    font-size: 15px;
+    min-height: 100vh;
+    
+    /* Center the global container perfectly on desktop viewports */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 24px;
+}
+.flexcontainer {
+    display: flex;
+    flex-direction: column; /* Stack vertically on mobile devices */
+    width: 100%;
+    max-width: 320px;       /* Compact mobile width limits */
+    border-radius: 8px;
+    overflow: hidden;       /* Forces child backgrounds to respect container corner curves */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+section {
+    padding: 48px;
+    display: flex;
+    flex-direction: column; /* Align items inside the card vertically */
+    align-items: flex-start; 
+}
+
+/* Specific Design Background Colors */
+.Sedans {
+    background-color: hsl(31, 77%, 52%); /* Bright Orange */
+}
+
+.Suvs {
+    background-color: hsl(184, 100%, 22%); /* Dark Cyan */
+}
+
+.luxury {
+    background-color: hsl(179, 100%, 13%); /* Very Dark Cyan */
+}
+
+section img {
+    margin-bottom: 35px;
+}
+
+section h2 {
+    font-family: "Big Shoulders Display", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: hsl(0, 0%, 95%);
+    margin-bottom: 25px;
+}
+
+section p {
+    color: hsla(0, 0%, 100%, 0.75); /* Transparent white text for muted paragraphs */
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+button {
+    font-family: "Lexend Deca", sans-serif;
+    font-size: 15px;
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    background-color: hsl(0, 0%, 95%);
+    transition: all 0.2s ease;
+
+
+    /* The Magic Trick: Pushes the button cleanly to the bottom of the card block */
+    margin-top: auto; 
+}
+
+/* Specific Text Colors for Buttons based on Parent Section */
+.Sedans button { color: hsl(31, 77%, 52%); }
+.Suvs button { color: hsl(184, 100%, 22%); }
+.luxury button { color: hsl(179, 100%, 13%); }
+
+/* Button Hover State - Inverts color style elegantly */
+button:hover {
+    background-color: transparent;
+    border-color: hsl(0, 0%, 95%);
+    color: hsl(0, 0%, 95%) !important;
+}
+
+@media (min-width: 768px) {
+    .flexcontainer {
+        flex-direction: row; /* Switch layouts to flat side-by-side columns */
+        max-width: 920px;    /* Expands comfortable footprint sizing */
+    }
+    
+    section {
+        flex: 1;             /* Divides space evenly so all 3 columns share identical width */
+        min-height: 500px;   /* Consistent card height standard */
+    }
+}

@@ -1,1 +1,82 @@
-<h1>My First Git Push</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR code scanner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color :hsl(212, 45%, 89%); 
+            font-family:"Outfit",sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding:20px;
+        }
+        
+        .Blocks{
+            max-width: 320px;
+            width: 100%;
+            padding: 16px;
+            border-radius: 20px;
+            background-color: hsl(0, 0%, 100%);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05); 
+            text-align: center;
+        }
+
+        .banner{
+            width: 100%;       /* Forces image to scale perfectly to the card's inner width */
+            height: auto;      /* Maintains natural image aspect ratio */
+            border-radius: 12px;
+            margin-bottom: 24px; /* Creates clean spacing between the image and heading */
+        }
+
+        .description{
+            display: flex;
+            flex-direction: column;
+            padding: 0px 8px 16px 8px;
+            gap: 16px;
+        }
+
+        .heading {
+            color: hsl(218, 44%, 22%); /* Correct design heading dark-blue color */
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        p {
+            color: hsl(220, 15%, 55%); /* Correct design description muted gray-blue color */
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <main class="Blocks">
+        <img class="banner" src="image-qr-code.png" alt="Img not found">
+        <div class="description">
+            <p class="heading"> Improve your front-end 
+                skills by building projects</p>
+            <p> Scan the QR code to visit Frontend 
+                Mentor and take your coding skills to 
+                the next level</p>
+        </div>
+    </main>
+    
+</body>
+</html>
